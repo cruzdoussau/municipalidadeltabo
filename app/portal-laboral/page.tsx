@@ -12,7 +12,10 @@ type Oferta = {
   area: string;
   fechaPublicacion: string;
   postulacion: string;
-  modalidad: "Correo electrónico" | "Oficina de Partes";
+  modalidad:
+    | "Correo electrónico"
+    | "Oficina de Partes"
+    | "Correo electrónico y Oficina de Partes";
   correo?: string;
   asunto?: string;
   direccion?: string;
@@ -34,6 +37,108 @@ const documentos = [
 ];
 
 const ofertas: Oferta[] = [
+  {
+    id: "seguridad-publica-patrulleros-2026",
+    cargo: "Patrullero/a (20 vacantes)",
+    area: "Dirección de Seguridad Pública",
+    fechaPublicacion: "20 de noviembre de 2026",
+    postulacion:
+      "Desde el 20 hasta el 23 de noviembre de 2026, hasta las 14:00 horas.",
+    modalidad: "Oficina de Partes",
+    direccion: "Av. Las Cruces Norte N.° 401, Las Cruces, comuna de El Tabo.",
+    sourceUrl: "https://eltabo.cl/oportunidad-laboral-en-el-tabo/",
+    basesUrl:
+      "/documentos/portal-laboral/bases-patrullero-seguridad-publica-2026.pdf",
+    estado: "Cerrada",
+    resumen:
+      "Proceso de selección para proveer 20 cupos de patrullero/a del Programa Seguridad Comunitaria, destinados a reforzar las labores preventivas y de apoyo a la comunidad durante el inicio de la temporada estival.",
+    funciones: [
+      "Prestación a honorarios por $614.000 brutos mensuales, para el período del 1 al 31 de diciembre de 2026.",
+      "Turnos de mañana, tarde o noche, según las necesidades del servicio.",
+      "Requisito mínimo: enseñanza media completa y disponibilidad para realizar turnos.",
+      "Labores de observación, patrullaje preventivo, comunicación de factores de riesgo y primera respuesta dentro de las atribuciones del cargo.",
+    ],
+    image:
+      "/images/portal-laboral/oferta-patrulleros-seguridad-publica-2026.png",
+  },
+  {
+    id: "secpla-ingeniero-civil-sanitario-2026",
+    cargo: "Ingeniero/a Civil - Proyectos Sanitarios",
+    area: "SECPLA · Programa Elaboración de Iniciativas de Inversión",
+    fechaPublicacion: "16 de noviembre de 2026",
+    postulacion:
+      "Desde el 16 al 18 de noviembre de 2026, hasta las 00:00 horas.",
+    modalidad: "Correo electrónico y Oficina de Partes",
+    correo: "secplamunicipio@eltabo.cl",
+    asunto: "Oferta Laboral Ingeniero Civil",
+    direccion: "Av. Las Cruces Norte N.° 401, Las Cruces, comuna de El Tabo.",
+    sourceUrl:
+      "https://eltabo.cl/municipio-de-el-tabo-abre-ofertas-laborales-para-tres-cargos-profesionales-en-secpla/",
+    basesUrl:
+      "/documentos/portal-laboral/bases-ingeniero-civil-secpla-2026.pdf",
+    estado: "Cerrada",
+    resumen:
+      "Profesional para formular, diseñar, calcular y gestionar proyectos municipales de infraestructura sanitaria, incluyendo redes de agua potable, alcantarillado y evacuación de aguas lluvias.",
+    funciones: [
+      "Contrato a honorarios, jornada completa y remuneración de $2.000.000.",
+      "Título profesional de Ingeniero/a Civil y patente profesional vigente, ambos requisitos excluyentes.",
+      "Formulación de iniciativas para fondos públicos y diseño de redes sanitarias, memorias de cálculo y planimetrías.",
+      "Gestión de factibilidades y aprobaciones ante ESVAL, Seremi de Salud, DOH, SERVIU y otros organismos revisores.",
+    ],
+    image: "/images/portal-laboral/oferta-secpla-profesionales-2026.png",
+  },
+  {
+    id: "secpla-ingeniero-civil-vialidad-2026",
+    cargo: "Ingeniero/a Civil - Vialidad e Infraestructura",
+    area: "SECPLA · Programa Elaboración de Iniciativas de Inversión",
+    fechaPublicacion: "16 de noviembre de 2026",
+    postulacion:
+      "Desde el 16 al 18 de noviembre de 2026, hasta las 00:00 horas.",
+    modalidad: "Correo electrónico y Oficina de Partes",
+    correo: "secplamunicipio@eltabo.cl",
+    asunto: "Oferta Laboral Ingeniero Civil",
+    direccion: "Av. Las Cruces Norte N.° 401, Las Cruces, comuna de El Tabo.",
+    sourceUrl:
+      "https://eltabo.cl/municipio-de-el-tabo-abre-ofertas-laborales-para-tres-cargos-profesionales-en-secpla/",
+    basesUrl:
+      "/documentos/portal-laboral/bases-ingeniero-civil-secpla-2026.pdf",
+    estado: "Cerrada",
+    resumen:
+      "Profesional para formular, diseñar y calcular proyectos de vialidad, pavimentación, aguas lluvias, infraestructura pública y obras civiles impulsados por SECPLA.",
+    funciones: [
+      "Contrato a honorarios, jornada completa y remuneración de $2.000.000.",
+      "Título profesional de Ingeniero/a Civil y patente profesional vigente, ambos requisitos excluyentes.",
+      "Diseño vial, pavimentación, accesibilidad universal, cálculo estructural y obras civiles.",
+      "Tramitación de proyectos y observaciones ante SERVIU, Vialidad, Seremi de Transportes y Dirección de Obras Municipales.",
+    ],
+    image: "/images/portal-laboral/oferta-secpla-profesionales-2026.png",
+  },
+  {
+    id: "secpla-ingeniero-constructor-2026",
+    cargo: "Ingeniero/a Constructor/a o Constructor/a Civil",
+    area: "SECPLA · Programa Elaboración de Iniciativas de Inversión",
+    fechaPublicacion: "16 de noviembre de 2026",
+    postulacion:
+      "Desde el 16 al 18 de noviembre de 2026, hasta las 00:00 horas.",
+    modalidad: "Correo electrónico y Oficina de Partes",
+    correo: "secplamunicipio@eltabo.cl",
+    asunto: "Oferta Laboral Ingeniero Constructor",
+    direccion: "Av. Las Cruces Norte N.° 401, Las Cruces, comuna de El Tabo.",
+    sourceUrl:
+      "https://eltabo.cl/municipio-de-el-tabo-abre-ofertas-laborales-para-tres-cargos-profesionales-en-secpla/",
+    basesUrl:
+      "/documentos/portal-laboral/bases-ingeniero-constructor-secpla-2026.pdf",
+    estado: "Cerrada",
+    resumen:
+      "Profesional del área de proyectos e infraestructura comunal para formular iniciativas de inversión y actuar como contraparte técnica de consultorías externas.",
+    funciones: [
+      "Una vacante, contrato a honorarios, jornada completa y remuneración de $1.800.000.",
+      "Título profesional de Ingeniero/a Constructor/a o Constructor/a Civil.",
+      "Experiencia deseable de 2 a 3 años en el sector público o municipal, o en proyectos de infraestructura pública.",
+      "Elaboración de expedientes técnicos, supervisión en terreno y coordinación de instancias de participación ciudadana.",
+    ],
+    image: "/images/portal-laboral/oferta-secpla-profesionales-2026.png",
+  },
   {
     id: "programa-acceso-justicia-abogado",
     cargo: "Abogado/a",
@@ -398,16 +503,28 @@ export default function PortalLaboralPage() {
                   La información se mantiene disponible como referencia. No se
                   reciben nuevas postulaciones para este proceso.
                 </p>
-                {selected.sourceUrl && (
-                  <a
-                    href={selected.sourceUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="mt-6 inline-block rounded-full bg-white px-7 py-4 text-center text-sm font-black text-[#0b274e] shadow-sm ring-1 ring-slate-200 transition hover:bg-blue-50"
-                  >
-                    Ver publicación oficial
-                  </a>
-                )}
+                <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+                  {selected.basesUrl && (
+                    <a
+                      href={selected.basesUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="rounded-full bg-blue-700 px-7 py-4 text-center text-sm font-black text-white shadow-md transition hover:bg-blue-800"
+                    >
+                      Descargar bases oficiales
+                    </a>
+                  )}
+                  {selected.sourceUrl && (
+                    <a
+                      href={selected.sourceUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="rounded-full bg-white px-7 py-4 text-center text-sm font-black text-[#0b274e] shadow-sm ring-1 ring-slate-200 transition hover:bg-blue-50"
+                    >
+                      Ver publicación oficial
+                    </a>
+                  )}
+                </div>
               </div>
             ) : selected.modalidad === "Oficina de Partes" ? (
               <div className="rounded-xl border border-[#e2eaf4] bg-[#f8fbff] p-6 shadow-sm">
