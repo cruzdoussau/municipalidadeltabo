@@ -1,4 +1,5 @@
 import octoberNews from "../data/noticias-octubre-2026.json";
+import novemberNews from "../data/noticias-noviembre-2026.json";
 
 export type CategoriaNoticia =
   | "Todas"
@@ -227,6 +228,7 @@ const legacyNoticias: Noticia[] = [
 ];
 
 export const initialNoticias: Noticia[] = [
+  ...(novemberNews as Noticia[]),
   ...(octoberNews as Noticia[]),
   ...legacyNoticias,
 ];
